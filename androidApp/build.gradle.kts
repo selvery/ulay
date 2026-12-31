@@ -6,6 +6,12 @@ plugins {
 
 android {
     namespace = "dev.ccandroid"
+
+    defaultConfig {
+        ndk {
+            abiFilters += setOf("arm64-v8a", "armeabi-v7a")
+        }
+    }
 }
 
 dependencies {
